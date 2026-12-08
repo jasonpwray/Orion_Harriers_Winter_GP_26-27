@@ -1,0 +1,463 @@
+table,runner,race,venue,race_points,running_total,races_run
+Men Division 1,Mick Mcternan,1,Hylands Park,24,24,1
+Men Division 1,Mick Mcternan,2,One Tree Hill,24,48,2
+Men Division 1,Mick Mcternan,3,Easterbrook End,,48,2
+Men Division 1,Mick Mcternan,4,Hog Hill,,48,2
+Men Division 1,Mick Mcternan,5,Trent Park,12,60,3
+Men Division 1,Mick Mcternan,6,Basildon,24,84,4
+Men Division 1,Brian Jenkins,1,Hylands Park,22,22,1
+Men Division 1,Brian Jenkins,2,One Tree Hill,22,44,2
+Men Division 1,Brian Jenkins,3,Easterbrook End,,44,2
+Men Division 1,Brian Jenkins,4,Hog Hill,,44,2
+Men Division 1,Brian Jenkins,5,Trent Park,,44,2
+Men Division 1,Brian Jenkins,6,Basildon,18,62,3
+Men Division 1,Jason Wray,1,Hylands Park,20,20,1
+Men Division 1,Jason Wray,2,One Tree Hill,,20,1
+Men Division 1,Jason Wray,3,Easterbrook End,,20,1
+Men Division 1,Jason Wray,4,Hog Hill,,20,1
+Men Division 1,Jason Wray,5,Trent Park,11,31,2
+Men Division 1,Jason Wray,6,Basildon,22,53,3
+Men Division 1,Bob Glasgow,1,Hylands Park,14,14,1
+Men Division 1,Bob Glasgow,2,One Tree Hill,16,30,2
+Men Division 1,Bob Glasgow,3,Easterbrook End,,30,2
+Men Division 1,Bob Glasgow,4,Hog Hill,,30,2
+Men Division 1,Bob Glasgow,5,Trent Park,,30,2
+Men Division 1,Bob Glasgow,6,Basildon,16,46,3
+Men Division 1,Neil McGoun,1,Hylands Park,12,12,1
+Men Division 1,Neil McGoun,2,One Tree Hill,18,30,2
+Men Division 1,Neil McGoun,3,Easterbrook End,,30,2
+Men Division 1,Neil McGoun,4,Hog Hill,,30,2
+Men Division 1,Neil McGoun,5,Trent Park,,30,2
+Men Division 1,Neil McGoun,6,Basildon,12,42,3
+Men Division 1,Russell Brown,1,Hylands Park,,0,0
+Men Division 1,Russell Brown,2,One Tree Hill,20,20,1
+Men Division 1,Russell Brown,3,Easterbrook End,,20,1
+Men Division 1,Russell Brown,4,Hog Hill,,20,1
+Men Division 1,Russell Brown,5,Trent Park,,20,1
+Men Division 1,Russell Brown,6,Basildon,20,40,2
+Men Division 1,Tim Wright,1,Hylands Park,,0,0
+Men Division 1,Tim Wright,2,One Tree Hill,14,14,1
+Men Division 1,Tim Wright,3,Easterbrook End,11,25,2
+Men Division 1,Tim Wright,4,Hog Hill,,25,2
+Men Division 1,Tim Wright,5,Trent Park,,25,2
+Men Division 1,Tim Wright,6,Basildon,14,39,3
+Men Division 1,Graeme Bell,1,Hylands Park,10,10,1
+Men Division 1,Graeme Bell,2,One Tree Hill,,10,1
+Men Division 1,Graeme Bell,3,Easterbrook End,,10,1
+Men Division 1,Graeme Bell,4,Hog Hill,7,17,2
+Men Division 1,Graeme Bell,5,Trent Park,5,22,3
+Men Division 1,Graeme Bell,6,Basildon,10,32,4
+Men Division 1,Stephen Thompson,1,Hylands Park,18,18,1
+Men Division 1,Stephen Thompson,2,One Tree Hill,,18,1
+Men Division 1,Stephen Thompson,3,Easterbrook End,12,30,2
+Men Division 1,Stephen Thompson,4,Hog Hill,,30,2
+Men Division 1,Stephen Thompson,5,Trent Park,,30,2
+Men Division 1,Stephen Thompson,6,Basildon,,30,2
+Men Division 1,Max Bell,1,Hylands Park,,0,0
+Men Division 1,Max Bell,2,One Tree Hill,,0,0
+Men Division 1,Max Bell,3,Easterbrook End,,0,0
+Men Division 1,Max Bell,4,Hog Hill,11,11,1
+Men Division 1,Max Bell,5,Trent Park,7,18,2
+Men Division 1,Max Bell,6,Basildon,10,28,3
+Men Division 1,Gary Bartlett,1,Hylands Park,10,10,1
+Men Division 1,Gary Bartlett,2,One Tree Hill,,10,1
+Men Division 1,Gary Bartlett,3,Easterbrook End,,10,1
+Men Division 1,Gary Bartlett,4,Hog Hill,6,16,2
+Men Division 1,Gary Bartlett,5,Trent Park,6,22,3
+Men Division 1,Gary Bartlett,6,Basildon,,22,3
+Men Division 1,Paul Williams,1,Hylands Park,,0,0
+Men Division 1,Paul Williams,2,One Tree Hill,,0,0
+Men Division 1,Paul Williams,3,Easterbrook End,10,10,1
+Men Division 1,Paul Williams,4,Hog Hill,5,15,2
+Men Division 1,Paul Williams,5,Trent Park,5,20,3
+Men Division 1,Paul Williams,6,Basildon,,20,3
+Men Division 1,Zoltan Fodor,1,Hylands Park,,0,0
+Men Division 1,Zoltan Fodor,2,One Tree Hill,,0,0
+Men Division 1,Zoltan Fodor,3,Easterbrook End,,0,0
+Men Division 1,Zoltan Fodor,4,Hog Hill,10,10,1
+Men Division 1,Zoltan Fodor,5,Trent Park,9,19,2
+Men Division 1,Zoltan Fodor,6,Basildon,,19,2
+Men Division 1,Andy Lunn,1,Hylands Park,,0,0
+Men Division 1,Andy Lunn,2,One Tree Hill,,0,0
+Men Division 1,Andy Lunn,3,Easterbrook End,,0,0
+Men Division 1,Andy Lunn,4,Hog Hill,8,8,1
+Men Division 1,Andy Lunn,5,Trent Park,8,16,2
+Men Division 1,Andy Lunn,6,Basildon,,16,2
+Men Division 1,Ted Allaway,1,Hylands Park,16,16,1
+Men Division 1,Ted Allaway,2,One Tree Hill,,16,1
+Men Division 1,Ted Allaway,3,Easterbrook End,,16,1
+Men Division 1,Ted Allaway,4,Hog Hill,,16,1
+Men Division 1,Ted Allaway,5,Trent Park,,16,1
+Men Division 1,Ted Allaway,6,Basildon,,16,1
+Men Division 1,Dave Wilson,1,Hylands Park,,0,0
+Men Division 1,Dave Wilson,2,One Tree Hill,,0,0
+Men Division 1,Dave Wilson,3,Easterbrook End,,0,0
+Men Division 1,Dave Wilson,4,Hog Hill,12,12,1
+Men Division 1,Dave Wilson,5,Trent Park,,12,1
+Men Division 1,Dave Wilson,6,Basildon,,12,1
+Men Division 1,Edward Lunn,1,Hylands Park,,0,0
+Men Division 1,Edward Lunn,2,One Tree Hill,,0,0
+Men Division 1,Edward Lunn,3,Easterbrook End,,0,0
+Men Division 1,Edward Lunn,4,Hog Hill,,0,0
+Men Division 1,Edward Lunn,5,Trent Park,10,10,1
+Men Division 1,Edward Lunn,6,Basildon,,10,1
+Men Division 1,John Sable,1,Hylands Park,,0,0
+Men Division 1,John Sable,2,One Tree Hill,,0,0
+Men Division 1,John Sable,3,Easterbrook End,,0,0
+Men Division 1,John Sable,4,Hog Hill,9,9,1
+Men Division 1,John Sable,5,Trent Park,,9,1
+Men Division 1,John Sable,6,Basildon,,9,1
+Men Division 2,Jamie Stafford,1,Hylands Park,,0,0
+Men Division 2,Jamie Stafford,2,One Tree Hill,24,24,1
+Men Division 2,Jamie Stafford,3,Easterbrook End,12,36,2
+Men Division 2,Jamie Stafford,4,Hog Hill,12,48,3
+Men Division 2,Jamie Stafford,5,Trent Park,12,60,4
+Men Division 2,Jamie Stafford,6,Basildon,24,84,5
+Men Division 2,Paul Goodhew,1,Hylands Park,,0,0
+Men Division 2,Paul Goodhew,2,One Tree Hill,22,22,1
+Men Division 2,Paul Goodhew,3,Easterbrook End,,22,1
+Men Division 2,Paul Goodhew,4,Hog Hill,,22,1
+Men Division 2,Paul Goodhew,5,Trent Park,,22,1
+Men Division 2,Paul Goodhew,6,Basildon,22,44,2
+Men Division 2,Paul Wilson,1,Hylands Park,,0,0
+Men Division 2,Paul Wilson,2,One Tree Hill,,0,0
+Men Division 2,Paul Wilson,3,Easterbrook End,10,10,1
+Men Division 2,Paul Wilson,4,Hog Hill,11,21,2
+Men Division 2,Paul Wilson,5,Trent Park,,21,2
+Men Division 2,Paul Wilson,6,Basildon,,21,2
+Men Division 2,Liam Hazelton,1,Hylands Park,,0,0
+Men Division 2,Liam Hazelton,2,One Tree Hill,,0,0
+Men Division 2,Liam Hazelton,3,Easterbrook End,11,11,1
+Men Division 2,Liam Hazelton,4,Hog Hill,,11,1
+Men Division 2,Liam Hazelton,5,Trent Park,,11,1
+Men Division 2,Liam Hazelton,6,Basildon,,11,1
+Men Division 2,Thomas Rodgers,1,Hylands Park,,0,0
+Men Division 2,Thomas Rodgers,2,One Tree Hill,,0,0
+Men Division 2,Thomas Rodgers,3,Easterbrook End,9,9,1
+Men Division 2,Thomas Rodgers,4,Hog Hill,,9,1
+Men Division 2,Thomas Rodgers,5,Trent Park,,9,1
+Men Division 2,Thomas Rodgers,6,Basildon,,9,1
+Men Division 2,Steve Taylor,1,Hylands Park,,0,0
+Men Division 2,Steve Taylor,2,One Tree Hill,,0,0
+Men Division 2,Steve Taylor,3,Easterbrook End,8,8,1
+Men Division 2,Steve Taylor,4,Hog Hill,,8,1
+Men Division 2,Steve Taylor,5,Trent Park,,8,1
+Men Division 2,Steve Taylor,6,Basildon,,8,1
+Men Division 2,Ben Fisher,1,Hylands Park,,0,0
+Men Division 2,Ben Fisher,2,One Tree Hill,,0,0
+Men Division 2,Ben Fisher,3,Easterbrook End,7,7,1
+Men Division 2,Ben Fisher,4,Hog Hill,,7,1
+Men Division 2,Ben Fisher,5,Trent Park,,7,1
+Men Division 2,Ben Fisher,6,Basildon,,7,1
+Men Division 2,Steve Bennett,1,Hylands Park,,0,0
+Men Division 2,Steve Bennett,2,One Tree Hill,,0,0
+Men Division 2,Steve Bennett,3,Easterbrook End,6,6,1
+Men Division 2,Steve Bennett,4,Hog Hill,,6,1
+Men Division 2,Steve Bennett,5,Trent Park,,6,1
+Men Division 2,Steve Bennett,6,Basildon,,6,1
+Men Division 3,Roger Maidment,1,Hylands Park,24,24,1
+Men Division 3,Roger Maidment,2,One Tree Hill,,24,1
+Men Division 3,Roger Maidment,3,Easterbrook End,12,36,2
+Men Division 3,Roger Maidment,4,Hog Hill,,36,2
+Men Division 3,Roger Maidment,5,Trent Park,,36,2
+Men Division 3,Roger Maidment,6,Basildon,24,60,3
+Men Division 3,Lee Dale,1,Hylands Park,20,20,1
+Men Division 3,Lee Dale,2,One Tree Hill,24,44,2
+Men Division 3,Lee Dale,3,Easterbrook End,,44,2
+Men Division 3,Lee Dale,4,Hog Hill,,44,2
+Men Division 3,Lee Dale,5,Trent Park,,44,2
+Men Division 3,Lee Dale,6,Basildon,,44,2
+Men Division 3,Dave Manington,1,Hylands Park,22,22,1
+Men Division 3,Dave Manington,2,One Tree Hill,,22,1
+Men Division 3,Dave Manington,3,Easterbrook End,10,32,2
+Men Division 3,Dave Manington,4,Hog Hill,10,42,3
+Men Division 3,Dave Manington,5,Trent Park,,42,3
+Men Division 3,Dave Manington,6,Basildon,,42,3
+Men Division 3,Josh Seager,1,Hylands Park,,0,0
+Men Division 3,Josh Seager,2,One Tree Hill,,0,0
+Men Division 3,Josh Seager,3,Easterbrook End,11,11,1
+Men Division 3,Josh Seager,4,Hog Hill,12,23,2
+Men Division 3,Josh Seager,5,Trent Park,12,35,3
+Men Division 3,Josh Seager,6,Basildon,,35,3
+Men Division 3,Koen Van Dam,1,Hylands Park,,0,0
+Men Division 3,Koen Van Dam,2,One Tree Hill,,0,0
+Men Division 3,Koen Van Dam,3,Easterbrook End,7,7,1
+Men Division 3,Koen Van Dam,4,Hog Hill,5,12,2
+Men Division 3,Koen Van Dam,5,Trent Park,10,22,3
+Men Division 3,Koen Van Dam,6,Basildon,,22,3
+Men Division 3,Simon Carter,1,Hylands Park,,0,0
+Men Division 3,Simon Carter,2,One Tree Hill,22,22,1
+Men Division 3,Simon Carter,3,Easterbrook End,,22,1
+Men Division 3,Simon Carter,4,Hog Hill,,22,1
+Men Division 3,Simon Carter,5,Trent Park,,22,1
+Men Division 3,Simon Carter,6,Basildon,,22,1
+Men Division 3,Scott McMillan,1,Hylands Park,,0,0
+Men Division 3,Scott McMillan,2,One Tree Hill,,0,0
+Men Division 3,Scott McMillan,3,Easterbrook End,,0,0
+Men Division 3,Scott McMillan,4,Hog Hill,,0,0
+Men Division 3,Scott McMillan,5,Trent Park,,0,0
+Men Division 3,Scott McMillan,6,Basildon,22,22,1
+Men Division 3,Peter Bulaitis,1,Hylands Park,16,16,1
+Men Division 3,Peter Bulaitis,2,One Tree Hill,,16,1
+Men Division 3,Peter Bulaitis,3,Easterbrook End,,16,1
+Men Division 3,Peter Bulaitis,4,Hog Hill,5,21,2
+Men Division 3,Peter Bulaitis,5,Trent Park,,21,2
+Men Division 3,Peter Bulaitis,6,Basildon,,21,2
+Men Division 3,Craig Connell,1,Hylands Park,,0,0
+Men Division 3,Craig Connell,2,One Tree Hill,,0,0
+Men Division 3,Craig Connell,3,Easterbrook End,9,9,1
+Men Division 3,Craig Connell,4,Hog Hill,11,20,2
+Men Division 3,Craig Connell,5,Trent Park,,20,2
+Men Division 3,Craig Connell,6,Basildon,,20,2
+Men Division 3,Grant Corton,1,Hylands Park,,0,0
+Men Division 3,Grant Corton,2,One Tree Hill,,0,0
+Men Division 3,Grant Corton,3,Easterbrook End,,0,0
+Men Division 3,Grant Corton,4,Hog Hill,,0,0
+Men Division 3,Grant Corton,5,Trent Park,,0,0
+Men Division 3,Grant Corton,6,Basildon,20,20,1
+Men Division 3,Glenn Gosling,1,Hylands Park,18,18,1
+Men Division 3,Glenn Gosling,2,One Tree Hill,,18,1
+Men Division 3,Glenn Gosling,3,Easterbrook End,,18,1
+Men Division 3,Glenn Gosling,4,Hog Hill,,18,1
+Men Division 3,Glenn Gosling,5,Trent Park,,18,1
+Men Division 3,Glenn Gosling,6,Basildon,,18,1
+Men Division 3,Max Van Dam,1,Hylands Park,,0,0
+Men Division 3,Max Van Dam,2,One Tree Hill,,0,0
+Men Division 3,Max Van Dam,3,Easterbrook End,,0,0
+Men Division 3,Max Van Dam,4,Hog Hill,6,6,1
+Men Division 3,Max Van Dam,5,Trent Park,11,17,2
+Men Division 3,Max Van Dam,6,Basildon,,17,2
+Men Division 3,George West,1,Hylands Park,,0,0
+Men Division 3,George West,2,One Tree Hill,,0,0
+Men Division 3,George West,3,Easterbrook End,6,6,1
+Men Division 3,George West,4,Hog Hill,5,11,2
+Men Division 3,George West,5,Trent Park,,11,2
+Men Division 3,George West,6,Basildon,,11,2
+Men Division 3,Jon West,1,Hylands Park,,0,0
+Men Division 3,Jon West,2,One Tree Hill,,0,0
+Men Division 3,Jon West,3,Easterbrook End,5,5,1
+Men Division 3,Jon West,4,Hog Hill,5,10,2
+Men Division 3,Jon West,5,Trent Park,,10,2
+Men Division 3,Jon West,6,Basildon,,10,2
+Men Division 3,Jiayi Zheng,1,Hylands Park,,0,0
+Men Division 3,Jiayi Zheng,2,One Tree Hill,,0,0
+Men Division 3,Jiayi Zheng,3,Easterbrook End,,0,0
+Men Division 3,Jiayi Zheng,4,Hog Hill,9,9,1
+Men Division 3,Jiayi Zheng,5,Trent Park,,9,1
+Men Division 3,Jiayi Zheng,6,Basildon,,9,1
+Men Division 3,Declan Hamblin,1,Hylands Park,,0,0
+Men Division 3,Declan Hamblin,2,One Tree Hill,,0,0
+Men Division 3,Declan Hamblin,3,Easterbrook End,,0,0
+Men Division 3,Declan Hamblin,4,Hog Hill,8,8,1
+Men Division 3,Declan Hamblin,5,Trent Park,,8,1
+Men Division 3,Declan Hamblin,6,Basildon,,8,1
+Men Division 3,Wayne Mckiernan,1,Hylands Park,,0,0
+Men Division 3,Wayne Mckiernan,2,One Tree Hill,,0,0
+Men Division 3,Wayne Mckiernan,3,Easterbrook End,8,8,1
+Men Division 3,Wayne Mckiernan,4,Hog Hill,,8,1
+Men Division 3,Wayne Mckiernan,5,Trent Park,,8,1
+Men Division 3,Wayne Mckiernan,6,Basildon,,8,1
+Men Division 3,Daniel Curzon,1,Hylands Park,,0,0
+Men Division 3,Daniel Curzon,2,One Tree Hill,,0,0
+Men Division 3,Daniel Curzon,3,Easterbrook End,,0,0
+Men Division 3,Daniel Curzon,4,Hog Hill,7,7,1
+Men Division 3,Daniel Curzon,5,Trent Park,,7,1
+Men Division 3,Daniel Curzon,6,Basildon,,7,1
+Men Division 3,Dan Carroll,1,Hylands Park,,0,0
+Men Division 3,Dan Carroll,2,One Tree Hill,,0,0
+Men Division 3,Dan Carroll,3,Easterbrook End,,0,0
+Men Division 3,Dan Carroll,4,Hog Hill,5,5,1
+Men Division 3,Dan Carroll,5,Trent Park,,5,1
+Men Division 3,Dan Carroll,6,Basildon,,5,1
+Men Division 3,John Gilroy,1,Hylands Park,,0,0
+Men Division 3,John Gilroy,2,One Tree Hill,,0,0
+Men Division 3,John Gilroy,3,Easterbrook End,5,5,1
+Men Division 3,John Gilroy,4,Hog Hill,,5,1
+Men Division 3,John Gilroy,5,Trent Park,,5,1
+Men Division 3,John Gilroy,6,Basildon,,5,1
+Men Division 3,Dan Green,1,Hylands Park,,0,0
+Men Division 3,Dan Green,2,One Tree Hill,,0,0
+Men Division 3,Dan Green,3,Easterbrook End,5,5,1
+Men Division 3,Dan Green,4,Hog Hill,,5,1
+Men Division 3,Dan Green,5,Trent Park,,5,1
+Men Division 3,Dan Green,6,Basildon,,5,1
+Men Division 3,Mark Slade,1,Hylands Park,,0,0
+Men Division 3,Mark Slade,2,One Tree Hill,,0,0
+Men Division 3,Mark Slade,3,Easterbrook End,,0,0
+Men Division 3,Mark Slade,4,Hog Hill,5,5,1
+Men Division 3,Mark Slade,5,Trent Park,,5,1
+Men Division 3,Mark Slade,6,Basildon,,5,1
+Women Division 1,Nikkii Barnett,1,Hylands Park,22,22,1
+Women Division 1,Nikkii Barnett,2,One Tree Hill,24,46,2
+Women Division 1,Nikkii Barnett,3,Easterbrook End,,46,2
+Women Division 1,Nikkii Barnett,4,Hog Hill,11,57,3
+Women Division 1,Nikkii Barnett,5,Trent Park,11,68,4
+Women Division 1,Nikkii Barnett,6,Basildon,22,90,5
+Women Division 1,Christine Inch,1,Hylands Park,14,14,1
+Women Division 1,Christine Inch,2,One Tree Hill,20,34,2
+Women Division 1,Christine Inch,3,Easterbrook End,10,44,3
+Women Division 1,Christine Inch,4,Hog Hill,,44,3
+Women Division 1,Christine Inch,5,Trent Park,8,52,4
+Women Division 1,Christine Inch,6,Basildon,18,70,5
+Women Division 1,Anna Waterman,1,Hylands Park,16,16,1
+Women Division 1,Anna Waterman,2,One Tree Hill,22,38,2
+Women Division 1,Anna Waterman,3,Easterbrook End,,38,2
+Women Division 1,Anna Waterman,4,Hog Hill,,38,2
+Women Division 1,Anna Waterman,5,Trent Park,10,48,3
+Women Division 1,Anna Waterman,6,Basildon,20,68,4
+Women Division 1,Harriet MacSween,1,Hylands Park,,0,0
+Women Division 1,Harriet MacSween,2,One Tree Hill,,0,0
+Women Division 1,Harriet MacSween,3,Easterbrook End,12,12,1
+Women Division 1,Harriet MacSween,4,Hog Hill,12,24,2
+Women Division 1,Harriet MacSween,5,Trent Park,12,36,3
+Women Division 1,Harriet MacSween,6,Basildon,24,60,4
+Women Division 1,Helen Pearce,1,Hylands Park,,0,0
+Women Division 1,Helen Pearce,2,One Tree Hill,18,18,1
+Women Division 1,Helen Pearce,3,Easterbrook End,8,26,2
+Women Division 1,Helen Pearce,4,Hog Hill,,26,2
+Women Division 1,Helen Pearce,5,Trent Park,6,32,3
+Women Division 1,Helen Pearce,6,Basildon,,32,3
+Women Division 1,Karen Lyons,1,Hylands Park,,0,0
+Women Division 1,Karen Lyons,2,One Tree Hill,,0,0
+Women Division 1,Karen Lyons,3,Easterbrook End,11,11,1
+Women Division 1,Karen Lyons,4,Hog Hill,9,20,2
+Women Division 1,Karen Lyons,5,Trent Park,9,29,3
+Women Division 1,Karen Lyons,6,Basildon,,29,3
+Women Division 1,Hayley Barron,1,Hylands Park,12,12,1
+Women Division 1,Hayley Barron,2,One Tree Hill,,12,1
+Women Division 1,Hayley Barron,3,Easterbrook End,9,21,2
+Women Division 1,Hayley Barron,4,Hog Hill,,21,2
+Women Division 1,Hayley Barron,5,Trent Park,7,28,3
+Women Division 1,Hayley Barron,6,Basildon,,28,3
+Women Division 1,Hayley Rogerson,1,Hylands Park,24,24,1
+Women Division 1,Hayley Rogerson,2,One Tree Hill,,24,1
+Women Division 1,Hayley Rogerson,3,Easterbrook End,,24,1
+Women Division 1,Hayley Rogerson,4,Hog Hill,,24,1
+Women Division 1,Hayley Rogerson,5,Trent Park,,24,1
+Women Division 1,Hayley Rogerson,6,Basildon,,24,1
+Women Division 1,Jo Elferink,1,Hylands Park,20,20,1
+Women Division 1,Jo Elferink,2,One Tree Hill,,20,1
+Women Division 1,Jo Elferink,3,Easterbrook End,,20,1
+Women Division 1,Jo Elferink,4,Hog Hill,,20,1
+Women Division 1,Jo Elferink,5,Trent Park,,20,1
+Women Division 1,Jo Elferink,6,Basildon,,20,1
+Women Division 1,Lorraine Gosling,1,Hylands Park,18,18,1
+Women Division 1,Lorraine Gosling,2,One Tree Hill,,18,1
+Women Division 1,Lorraine Gosling,3,Easterbrook End,,18,1
+Women Division 1,Lorraine Gosling,4,Hog Hill,,18,1
+Women Division 1,Lorraine Gosling,5,Trent Park,,18,1
+Women Division 1,Lorraine Gosling,6,Basildon,,18,1
+Women Division 1,Karen West,1,Hylands Park,,0,0
+Women Division 1,Karen West,2,One Tree Hill,,0,0
+Women Division 1,Karen West,3,Easterbrook End,7,7,1
+Women Division 1,Karen West,4,Hog Hill,10,17,2
+Women Division 1,Karen West,5,Trent Park,,17,2
+Women Division 1,Karen West,6,Basildon,,17,2
+Women Division 2,Morven Lean,1,Hylands Park,24,24,1
+Women Division 2,Morven Lean,2,One Tree Hill,24,48,2
+Women Division 2,Morven Lean,3,Easterbrook End,12,60,3
+Women Division 2,Morven Lean,4,Hog Hill,12,72,4
+Women Division 2,Morven Lean,5,Trent Park,12,84,5
+Women Division 2,Morven Lean,6,Basildon,24,108,6
+Women Division 2,Lucy Benson,1,Hylands Park,22,22,1
+Women Division 2,Lucy Benson,2,One Tree Hill,,22,1
+Women Division 2,Lucy Benson,3,Easterbrook End,,22,1
+Women Division 2,Lucy Benson,4,Hog Hill,9,31,2
+Women Division 2,Lucy Benson,5,Trent Park,9,40,3
+Women Division 2,Lucy Benson,6,Basildon,20,60,4
+Women Division 2,Hannah Jump,1,Hylands Park,,0,0
+Women Division 2,Hannah Jump,2,One Tree Hill,22,22,1
+Women Division 2,Hannah Jump,3,Easterbrook End,,22,1
+Women Division 2,Hannah Jump,4,Hog Hill,,22,1
+Women Division 2,Hannah Jump,5,Trent Park,10,32,2
+Women Division 2,Hannah Jump,6,Basildon,22,54,3
+Women Division 2,Celine Bradley,1,Hylands Park,,0,0
+Women Division 2,Celine Bradley,2,One Tree Hill,,0,0
+Women Division 2,Celine Bradley,3,Easterbrook End,11,11,1
+Women Division 2,Celine Bradley,4,Hog Hill,11,22,2
+Women Division 2,Celine Bradley,5,Trent Park,11,33,3
+Women Division 2,Celine Bradley,6,Basildon,,33,3
+Women Division 2,Mary Armitage,1,Hylands Park,,0,0
+Women Division 2,Mary Armitage,2,One Tree Hill,,0,0
+Women Division 2,Mary Armitage,3,Easterbrook End,9,9,1
+Women Division 2,Mary Armitage,4,Hog Hill,10,19,2
+Women Division 2,Mary Armitage,5,Trent Park,8,27,3
+Women Division 2,Mary Armitage,6,Basildon,,27,3
+Women Division 2,Janine Humberstone,1,Hylands Park,,0,0
+Women Division 2,Janine Humberstone,2,One Tree Hill,,0,0
+Women Division 2,Janine Humberstone,3,Easterbrook End,8,8,1
+Women Division 2,Janine Humberstone,4,Hog Hill,,8,1
+Women Division 2,Janine Humberstone,5,Trent Park,7,15,2
+Women Division 2,Janine Humberstone,6,Basildon,,15,2
+Women Division 2,Claire Huggins,1,Hylands Park,,0,0
+Women Division 2,Claire Huggins,2,One Tree Hill,,0,0
+Women Division 2,Claire Huggins,3,Easterbrook End,10,10,1
+Women Division 2,Claire Huggins,4,Hog Hill,,10,1
+Women Division 2,Claire Huggins,5,Trent Park,,10,1
+Women Division 2,Claire Huggins,6,Basildon,,10,1
+Women Division 3,Lorna Lee,1,Hylands Park,24,24,1
+Women Division 3,Lorna Lee,2,One Tree Hill,20,44,2
+Women Division 3,Lorna Lee,3,Easterbrook End,10,54,3
+Women Division 3,Lorna Lee,4,Hog Hill,12,66,4
+Women Division 3,Lorna Lee,5,Trent Park,9,75,5
+Women Division 3,Lorna Lee,6,Basildon,20,95,6
+Women Division 3,Joyce Berry,1,Hylands Park,,0,0
+Women Division 3,Joyce Berry,2,One Tree Hill,22,22,1
+Women Division 3,Joyce Berry,3,Easterbrook End,11,33,2
+Women Division 3,Joyce Berry,4,Hog Hill,,33,2
+Women Division 3,Joyce Berry,5,Trent Park,11,44,3
+Women Division 3,Joyce Berry,6,Basildon,,44,3
+Women Division 3,Laura Paddison,1,Hylands Park,,0,0
+Women Division 3,Laura Paddison,2,One Tree Hill,,0,0
+Women Division 3,Laura Paddison,3,Easterbrook End,,0,0
+Women Division 3,Laura Paddison,4,Hog Hill,,0,0
+Women Division 3,Laura Paddison,5,Trent Park,12,12,1
+Women Division 3,Laura Paddison,6,Basildon,24,36,2
+Women Division 3,Kerry Parker,1,Hylands Park,,0,0
+Women Division 3,Kerry Parker,2,One Tree Hill,,0,0
+Women Division 3,Kerry Parker,3,Easterbrook End,9,9,1
+Women Division 3,Kerry Parker,4,Hog Hill,11,20,2
+Women Division 3,Kerry Parker,5,Trent Park,10,30,3
+Women Division 3,Kerry Parker,6,Basildon,,30,3
+Women Division 3,Louise Juby,1,Hylands Park,,0,0
+Women Division 3,Louise Juby,2,One Tree Hill,24,24,1
+Women Division 3,Louise Juby,3,Easterbrook End,,24,1
+Women Division 3,Louise Juby,4,Hog Hill,,24,1
+Women Division 3,Louise Juby,5,Trent Park,,24,1
+Women Division 3,Louise Juby,6,Basildon,,24,1
+Women Division 3,Gail Seal,1,Hylands Park,,0,0
+Women Division 3,Gail Seal,2,One Tree Hill,,0,0
+Women Division 3,Gail Seal,3,Easterbrook End,6,6,1
+Women Division 3,Gail Seal,4,Hog Hill,8,14,2
+Women Division 3,Gail Seal,5,Trent Park,8,22,3
+Women Division 3,Gail Seal,6,Basildon,,22,3
+Women Division 3,Christine Kennedy,1,Hylands Park,,0,0
+Women Division 3,Christine Kennedy,2,One Tree Hill,,0,0
+Women Division 3,Christine Kennedy,3,Easterbrook End,,0,0
+Women Division 3,Christine Kennedy,4,Hog Hill,,0,0
+Women Division 3,Christine Kennedy,5,Trent Park,,0,0
+Women Division 3,Christine Kennedy,6,Basildon,22,22,1
+Women Division 3,Evarine Botha,1,Hylands Park,,0,0
+Women Division 3,Evarine Botha,2,One Tree Hill,,0,0
+Women Division 3,Evarine Botha,3,Easterbrook End,8,8,1
+Women Division 3,Evarine Botha,4,Hog Hill,10,18,2
+Women Division 3,Evarine Botha,5,Trent Park,,18,2
+Women Division 3,Evarine Botha,6,Basildon,,18,2
+Women Division 3,Louisa Pointon,1,Hylands Park,,0,0
+Women Division 3,Louisa Pointon,2,One Tree Hill,,0,0
+Women Division 3,Louisa Pointon,3,Easterbrook End,12,12,1
+Women Division 3,Louisa Pointon,4,Hog Hill,,12,1
+Women Division 3,Louisa Pointon,5,Trent Park,,12,1
+Women Division 3,Louisa Pointon,6,Basildon,,12,1
+Women Division 3,Beata Gaxha,1,Hylands Park,,0,0
+Women Division 3,Beata Gaxha,2,One Tree Hill,,0,0
+Women Division 3,Beata Gaxha,3,Easterbrook End,,0,0
+Women Division 3,Beata Gaxha,4,Hog Hill,9,9,1
+Women Division 3,Beata Gaxha,5,Trent Park,,9,1
+Women Division 3,Beata Gaxha,6,Basildon,,9,1
+Women Division 3,Karen Allworthy,1,Hylands Park,,0,0
+Women Division 3,Karen Allworthy,2,One Tree Hill,,0,0
+Women Division 3,Karen Allworthy,3,Easterbrook End,7,7,1
+Women Division 3,Karen Allworthy,4,Hog Hill,,7,1
+Women Division 3,Karen Allworthy,5,Trent Park,,7,1
+Women Division 3,Karen Allworthy,6,Basildon,,7,1
