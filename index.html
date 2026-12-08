@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orion Harriers Winter Grand Prix 2026/27</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<style>
+  :root {
+    --fg: #1d1d1f; --muted: #6b6b70; --bg: #f6f5f2; --panel: #ffffff; --line: #e3e1dc;
+    --grid: #ecebe7; --axis: #c9c7c1; --chart-muted: #b9b7b0;
+    --c1: #2f6fdb; --c2: #e07a1f; --c3: #2a9d6f; --c4: #c2417a; --c5: #7a5cc7;
+    --radius: 10px;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #ececec; --muted: #a3a3a8; --bg: #161617; --panel: #1f1f21; --line: #333336;
+      --grid: #2a2a2d; --axis: #48484c; --chart-muted: #55555a;
+      --c1: #6b9cf0; --c2: #f0a057; --c3: #57c497; --c4: #e077a6; --c5: #a68cec;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+  .gp { max-width: 1400px; margin: 0 auto; padding: 24px 20px 40px; }
+  .gp-title { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 0 0 4px; }
+  .gp-sub { color: var(--muted); margin: 0 0 24px; }
+  .gp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px; }
+  .gp-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; }
+  .gp-card h2 { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+  .gp-lead { margin: 0 0 12px; color: var(--muted); }
+  .gp-lead b { color: var(--fg); font-weight: 600; }
+  .gp-table-wrap { overflow-x: auto; }
+  .gp-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .gp-table th { text-align: left; font-weight: 600; color: var(--muted); font-size: 12px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .gp-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .gp-table tbody tr:last-child td { border-bottom: none; }
+  .gp-table .num { text-align: right; width: 4.5em; }
+  .gp-table .pos { width: 2em; color: var(--muted); }
+  .gp-table .sw { display: inline-block; width: 10px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+  .gp-table .nosw { display: inline-block; width: 16px; }
+  .gp-more { margin: 8px 0 20px; background: none; border: 1px solid var(--line); border-radius: var(--radius); color: var(--fg); font: inherit; font-size: 13px; padding: 4px 12px; cursor: pointer; }
+  .gp-more:hover { background: var(--bg); }
+  .gp-chart { position: relative; min-height: 270px; font-variant-numeric: tabular-nums; }
+  .gp-chart svg { display: block; width: 100%; overflow: visible; touch-action: none; }
+  .gp-chart .tick text { fill: var(--muted); font-size: 12px; }
+  .gp-chart .tick line { stroke: var(--grid); }
+  .gp-chart .domain { stroke: var(--axis); }
+  .gp-tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0,0,0,.15); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 2; }
+  .gp-tip .muted { color: var(--muted); }
+  .gp-note { color: var(--muted); font-size: 13px; margin-top: 24px; }
+  .gp-fail { color: var(--muted); padding: 20px 0; }
+</style>
+</head>
+<body>
+<div class="gp">
+  <h1 class="gp-title">Orion Harriers Winter Grand Prix 2026/27</h1>
+  <p class="gp-sub">Running Grand Prix total after each race, counting each runner's best 9 scores. Standings after Race <b id="lastrace">—</b> (<span id="lastvenue">—</span>).</p>
+  <div class="gp-grid" id="grid"></div>
+  <p class="gp-note">Points are each runner's best 9 scores; Runs is the number of races they've scored in. In the charts the top five are coloured to match the table and everyone else is grey. Point at or tap a line to see a runner's points. Ties are ranked by most races scored in, as the GP rules say. Runners who haven't scored yet are left off.</p>
+</div>
+
+<script>
+const TABLES = [
+  ['Men Division 1', "Men's Division 1"], ['Men Division 2', "Men's Division 2"], ['Men Division 3', "Men's Division 3"],
+  ['Women Division 1', "Women's Division 1"], ['Women Division 2', "Women's Division 2"], ['Women Division 3', "Women's Division 3"],
+];
+const TOP = 5;
+const COLORS = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)', 'var(--c5)'];
+const colorOf = (i) => (i < TOP ? COLORS[i] : 'var(--chart-muted)');
+const open = new Set();
+let DATA = null;
+
+function standings(table) {
+  const rows = DATA.filter((r) => r.table === table);
+  const races = d3.max(DATA, (r) => r.race) || 0;
+  const venues = {};
+  DATA.forEach((r) => { venues[r.race] = r.venue; });
+  const runners = [];
+  d3.group(rows, (r) => r.runner).forEach((rs, name) => {
+    const s = rs.slice().sort((a, b) => a.race - b.race);
+    const last = s[s.length - 1];
+    runners.push({ name, totals: s.map((r) => r.running_total), scored: s.map((r) => r.race_points),
+                   final: last.running_total, runs: last.races_run });
+  });
+  runners.sort((a, b) => b.final - a.final || b.runs - a.runs || a.name.localeCompare(b.name));
+  return { races, venues, runners };
+}
+
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  Object.assign(e, props);
+  kids.forEach((k) => e.append(k));
+  return e;
+}
+
+function buildCards() {
+  const grid = document.getElementById('grid');
+  TABLES.forEach(([key, heading]) => {
+    const card = el('section', { className: 'gp-card' });
+    card.dataset.table = key;
+    card.innerHTML = `
+      <h2></h2>
+      <p class="gp-lead">Leading: <span class="lead">—</span></p>
+      <div class="gp-table-wrap"><table class="gp-table">
+        <thead><tr><th class="pos">#</th><th>Name</th><th class="num">Points</th><th class="num">Runs</th></tr></thead>
+        <tbody></tbody></table></div>
+      <button type="button" class="gp-more" aria-expanded="false">Show full table</button>
+      <div class="gp-chart"></div>`;
+    card.querySelector('h2').textContent = heading;
+    card.querySelector('table').setAttribute('aria-label', heading + ' standings');
+    const btn = card.querySelector('.gp-more');
+    btn.addEventListener('click', () => {
+      if (open.has(key)) open.delete(key); else open.add(key);
+      btn.setAttribute('aria-expanded', String(open.has(key)));
+      btn.textContent = open.has(key) ? 'Show top 5 only' : 'Show full table';
+      drawTable(card);
+    });
+    grid.append(card);
+  });
+}
+
+function drawLead(card) {
+  const s = standings(card.dataset.table);
+  const span = card.querySelector('.lead');
+  span.replaceChildren();
+  if (!s.runners.length) { span.textContent = '—'; return; }
+  const [top, second] = s.runners;
+  span.append(el('b', { textContent: top.name }), ` on ${top.final} pts`);
+  if (second) {
+    const gap = top.final - second.final;
+    span.append(gap > 0 ? ` · ${gap} clear of ${second.name}` : ` · level with ${second.name}`);
+  }
+}
+
+function drawTable(card) {
+  const table = card.dataset.table;
+  const s = standings(table);
+  const body = card.querySelector('tbody');
+  body.replaceChildren();
+  const shown = open.has(table) ? s.runners : s.runners.slice(0, TOP);
+  shown.forEach((r, i) => {
+    const sw = el('span', { className: i < TOP ? 'sw' : 'nosw' });
+    if (i < TOP) sw.style.background = colorOf(i);
+    body.append(el('tr', {},
+      el('td', { className: 'pos', textContent: String(i + 1) }),
+      el('td', {}, sw, el('span', { textContent: r.name })),
+      el('td', { className: 'num', textContent: String(r.final) }),
+      el('td', { className: 'num', textContent: String(r.runs) })));
+  });
+  card.querySelector('.gp-more').hidden = s.runners.length <= TOP;
+}
+
+function drawChart(card) {
+  const box = card.querySelector('.gp-chart');
+  const table = card.dataset.table;
+  const s = standings(table);
+  box.replaceChildren();
+  if (!s.runners.length) { box.textContent = 'No scores yet.'; return; }
+
+  const W = Math.max(260, box.clientWidth), H = 260;
+  const m = { top: 10, right: 14, bottom: 26, left: 34 };
+  const iw = W - m.left - m.right, ih = H - m.top - m.bottom;
+  const raceNums = d3.range(1, s.races + 1);
+  const x = d3.scalePoint().domain(raceNums).range([0, iw]).padding(0.1);
+  const y = d3.scaleLinear().domain([0, d3.max(s.runners, (r) => r.final) || 1]).nice().range([ih, 0]);
+
+  const svg = d3.select(box).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+    .attr('role', 'img')
+    .attr('aria-label', `${table}: running Grand Prix totals after each of ${s.races} races. Leader ${s.runners[0].name} on ${s.runners[0].final} points.`);
+  const g = svg.append('g').attr('transform', `translate(${m.left},${m.top})`);
+  g.append('g').call(d3.axisLeft(y).ticks(5).tickSize(-iw).tickPadding(6)).call((a) => a.select('.domain').remove());
+  g.append('g').attr('transform', `translate(0,${ih})`).call(d3.axisBottom(x).tickFormat((n) => 'R' + n).tickSizeOuter(0));
+
+  const line = d3.line().x((v, i) => x(i + 1)).y((v) => y(v));
+  const order = s.runners.map((r, i) => ({ r, i })).reverse();
+  const baseW = (o) => (o.i < TOP ? 2.25 : 1.25), baseO = (o) => (o.i < TOP ? 1 : 0.55);
+  const paths = g.append('g').selectAll('path').data(order).join('path')
+    .attr('d', (o) => line(o.r.totals)).attr('fill', 'none').attr('stroke-linejoin', 'round')
+    .style('stroke', (o) => colorOf(o.i)).style('stroke-width', baseW).style('opacity', baseO);
+  g.append('g').selectAll('circle').data(order.filter((o) => o.i < TOP)).join('circle')
+    .attr('cx', (o) => x(o.r.totals.length)).attr('cy', (o) => y(o.r.final)).attr('r', 3)
+    .style('fill', (o) => colorOf(o.i));
+
+  const hl = g.append('circle').attr('r', 4).style('fill', 'none').style('stroke-width', 2).style('display', 'none');
+  const tip = el('div', { className: 'gp-tip', hidden: true });
+  box.append(tip);
+
+  const show = (ev) => {
+    const [px, py] = d3.pointer(ev, g.node());
+    let race = raceNums[0], best = Infinity;
+    raceNums.forEach((n) => { const d = Math.abs(x(n) - px); if (d < best) { best = d; race = n; } });
+    let pick = s.runners[0], pi = 0, bd = Infinity;
+    s.runners.forEach((r, i) => {
+      const d = Math.abs(y(r.totals[race - 1]) - py) + (i < TOP ? 0 : 3);
+      if (d < bd) { bd = d; pick = r; pi = i; }
+    });
+    paths.style('stroke-width', (o) => (o.r === pick ? 3.25 : baseW(o)))
+         .style('opacity', (o) => (o.r === pick ? 1 : o.i < TOP ? 0.6 : 0.3));
+    const cx = x(race), cy = y(pick.totals[race - 1]);
+    hl.attr('cx', cx).attr('cy', cy).style('stroke', colorOf(pi)).style('display', null);
+    const sc = pick.scored[race - 1];
+    const name = el('div', { textContent: `${pi + 1}. ${pick.name}` }); name.style.fontWeight = '600';
+    tip.replaceChildren(name,
+      el('div', { className: 'muted', textContent: `R${race} · ${s.venues[race] || ''}` }),
+      el('div', { textContent: `Scored ${sc == null ? '—' : sc} · total ${pick.totals[race - 1]}` }));
+    tip.hidden = false;
+    let left = m.left + cx + 12;
+    if (left + tip.offsetWidth > W) left = m.left + cx - tip.offsetWidth - 12;
+    tip.style.left = Math.max(0, left) + 'px';
+    tip.style.top = Math.max(0, m.top + cy - 20) + 'px';
+  };
+  const hide = () => { tip.hidden = true; hl.style('display', 'none'); paths.style('stroke-width', baseW).style('opacity', baseO); };
+  svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', iw).attr('height', ih)
+    .style('fill', 'transparent').on('pointermove', show).on('pointerdown', show).on('pointerleave', hide);
+}
+
+function drawAll() {
+  document.querySelectorAll('.gp-card').forEach((card) => { drawLead(card); drawTable(card); drawChart(card); });
+}
+
+buildCards();
+d3.csv('data/gp_running_totals.csv', (r) => ({
+  table: r.table, runner: r.runner, race: +r.race, venue: r.venue,
+  race_points: r.race_points === '' ? null : +r.race_points,
+  running_total: +r.running_total, races_run: +r.races_run,
+})).then((rows) => {
+  DATA = rows;
+  const n = d3.max(rows, (r) => r.race);
+  document.getElementById('lastrace').textContent = n;
+  document.getElementById('lastvenue').textContent = (rows.find((r) => r.race === n) || {}).venue || '—';
+  drawAll();
+  let w = window.innerWidth;
+  window.addEventListener('resize', () => { if (window.innerWidth !== w) { w = window.innerWidth; document.querySelectorAll('.gp-card').forEach(drawChart); } });
+}).catch(() => {
+  document.querySelectorAll('.gp-chart').forEach((b) => { b.replaceChildren(el('p', { className: 'gp-fail', textContent: "Couldn't load the results." })); });
+});
+</script>
+</body>
+</html>
